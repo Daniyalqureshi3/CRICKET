@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="
+       computer = computerChoice();
+      showResult('bat', computer, getResult('bat', computer));
+  ">
+    <img 
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI3FaDfs0uAWjTxoAJLpePIlK8jzlrtYdN1ouQQcdYkZqciyNunxOfNAoyFZRW2ha17j4&usqp=CAU" 
+      alt="bat"
+    >
+  </button>
+
+  <button onclick="
+     computer = computerChoice();
+    showResult('ball', computer, getResult('ball', computer));
+  ">
+    <img 
+      src="https://ca-sports.co.uk/cdn/shop/products/SUPER-TEST-CRICKET-BALLS-RED-3_800x.jpg?v=1659357516" 
+      alt="ball"
+    >
+  </button>
+
+  <button onclick="
+     computer = computerChoice();
+    showResult('stump', computer, getResult('stump', computer));
+  ">
+    <img 
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIlEGbzd710qVS3LjZF_Cj7943dncMQYmSpg&s" 
+      alt="stump"
+    >
+  </button>
+
+  <h3 id="user-move"></h3>
+  <h3 id="computer-move"></h3>
+  <h3 id="result"></h3>
+  <h3 id="score"></h3>
+
+  <button onclick="
+    localStorage.clear();
+    resetScore();
+  ">
+    Reset
+  </button>
+
+   <script src="./script.js"></script>
+</body>
+</html>
